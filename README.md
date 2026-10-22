@@ -25,7 +25,7 @@
 
 ## 👨‍💻 About Me
 
-I am a Data Science and Management postgraduate student with professional experience in Python development, AI/ML integration, workflow automation, and data-driven solutions.
+I am a Data Science and Management postgraduate student with professional experience in Data Science and Python development, AI/ML integration, workflow automation and data-driven solutions.
 
 My experience includes developing Python-based tools and plugins, integrating open-source AI models into VFX production pipelines, and building Transformer-based time-series forecasting models as a research intern at IIT Ropar.
 
