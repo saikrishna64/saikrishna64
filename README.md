@@ -153,6 +153,6 @@ Joint postgraduate programme offered by IIT Ropar and IIM Amritsar.
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building practical solutions through data science, intelligent systems, and automation.\</i>
-\</p>
+<p align="center">
+  <i>Building practical solutions through data science, automation, and intelligent systems.</i>
+</p>
