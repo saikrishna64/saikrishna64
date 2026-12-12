@@ -1,13 +1,26 @@
-# Sai Krishna
+<h1 align="center">Sai Krishna</h1>
 
-\<h3 align="center">Data Scientist | Python Developer | Data Engineering | AI/ML\</h3>
+<h3 align="center">
+  Data Scientist | Python Developer | Data Engineering
+</h3>
 
-\<p align="center">   M.Sc. Data Science \&amp; Management   \<br>   Indian Institute of Technology, Ropar \&amp; Indian Institute of Management, Amritsar \</p>
+<p align="center">
+  M.Sc. Data Science &amp; Management
+  <br>
+  Indian Institute of Technology, Ropar &amp;
+  Indian Institute of Management, Amritsar
+</p>
 
-\<p align="center">   \<a href="[https://github.com/saikrishna64](https://github.com/saikrishna64)">     \<img src="[https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<a href="[https://www.linkedin.com/in/skkesana](https://www.linkedin.com/in/skkesana)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/saikrishna64">
+    <img src="https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/skkesana">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+</p>
 
 ---
-
 ## 👨‍💻 About Me
 
 M.S. Data Science and Management candidate with professional experience in Data Science, Python development, AI/ML integration, and workflow automation. Skilled in Python, SQL, Machine Learning, Deep Learning, Data Analytics, and Computer Vision, with hands-on knowledge of Data Engineering and Generative AI technologies.
