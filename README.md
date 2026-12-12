@@ -2,20 +2,9 @@
 
 \<h3 align="center">Data Scientist | Python Developer | Data Engineering | AI/ML\</h3>
 
-\<p align="center">
-&#x20; M.Sc. Data Science & Management
-&#x20; \<br>
-&#x20; Indian Institute of Technology, Ropar & Indian Institute of Management, Amritsar
-\</p>
+\<p align="center">   M.Sc. Data Science \&amp; Management   \<br>   Indian Institute of Technology, Ropar \&amp; Indian Institute of Management, Amritsar \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/saikrishna64](https://github.com/saikrishna64)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/skkesana](https://www.linkedin.com/in/skkesana)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/saikrishna64](https://github.com/saikrishna64)">     \<img src="[https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-saikrishna64-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<a href="[https://www.linkedin.com/in/skkesana](https://www.linkedin.com/in/skkesana)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a> \</p>
 
 ---
 
