@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  M.Sc. Data Science &amp; Management
+  M.S. Data Science &amp; Management
   <br>
   Indian Institute of Technology, Ropar &amp;
   Indian Institute of Management, Amritsar
