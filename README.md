@@ -84,6 +84,7 @@ Developed an end-to-end data engineering pipeline using Microsoft Fabric to inge
     <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Retail Data Engineering Project">
   </a>
 </p>
+
 ### 3. Automated 3D Reconstruction Pipeline from Multi-View Video Data
 
 Developed an automated pipeline for generating 3D models from multi-view image datasets using Meshroom.
