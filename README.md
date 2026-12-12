@@ -68,12 +68,6 @@ Research project focused on short-term and long-term soil moisture forecasting u
   </a> 
 </p>
 
-<p>
-  <a href="https://github.com/saikrishna64/Soil_Moisture_Forecasting_Using_Transformer_Model">
-    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Soil Moisture Forecasting Project">
-  </a>
-</p>
-
 ### 2. End-to-End Retail Medallion Data Pipeline & Executive KPI Dashboard
 
 Developed an end-to-end data engineering pipeline using Microsoft Fabric to ingest, transform, and analyse retail datasets.
